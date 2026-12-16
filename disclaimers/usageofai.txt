@@ -1,0 +1,4 @@
+Claude AI Usage:
+- Fixing bugs in Rust version
+- Rewriting readme.md (i can't spell for shit)
+
