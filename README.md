@@ -50,7 +50,7 @@ doppeldomain scan example.com --active-only --output results.json
 
 ### Example Output:
 
-<img width="1053" height="770" alt="image" src="https://github.com/user-attachments/assets/60c2a241-efba-4531-b134-d33d889b4af3" />
+<img width="1074" height="850" alt="image" src="https://github.com/user-attachments/assets/27a60a5b-1ecc-4159-91d2-b13d5d913a5a" />
 
 ### Disclaimer:
 
