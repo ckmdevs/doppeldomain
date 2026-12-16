@@ -2,6 +2,6 @@ X = Done
 
 1. Finish up readme (X)
 2. Finish up the .py version of doppeldomain (X)
-3. Finish up the rust version of doppeldomain
+3. Finish up the rust version of doppeldomain (X)
 4. Fix a bug with slow crt.sh cus of ratelimits (X)
 
