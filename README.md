@@ -18,7 +18,23 @@ Takes a domain and checks newly registered domains, certificate transparency log
 - **Registration Age & Risk:** Checks RDAP registration dates and scores finding (LOW, MEDIUM, HIGH) based on the live DNS, SSL certs & MX records
 - **Super Clean Output:** Beautiful terminal design, + `--json & --csv` export
 
-### Installation:
+### Installation
+
+Requires **Python 3.10+** on Windows, Linux, or macOS.
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd Doppeldomain/pythonversion
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(On Windows, use `py -m pip install -r requirements.txt` if `pip` is not recognized.)*
+
+### Usage Guide:
 
 Scan a domain for active lookalikes and recent SSL certificates:
 
@@ -34,7 +50,7 @@ doppeldomain scan example.com --active-only --output results.json
 
 ### Example Output:
 
-Coming soon!
+<img width="1053" height="770" alt="image" src="https://github.com/user-attachments/assets/60c2a241-efba-4531-b134-d33d889b4af3" />
 
 ### Disclaimer:
 
