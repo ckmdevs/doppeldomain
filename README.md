@@ -54,7 +54,7 @@ doppeldomain scan example.com --active-only --output results.json
 
 ### Disclaimer:
 
-is project is developed strictly for **defensive security research, brand protection, threat intelligence, and authorized security assessments**.
+This project is developed strictly for **defensive security research, brand protection, threat intelligence, and authorized security assessments**.
 
 * All example domains and IP addresses shown in documentation use RFC 2606 (`example.com`) and RFC 5737 (`192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24`) reserved documentation ranges.
 * Users are responsible for complying with all applicable laws and API rate limits when querying public DNS, RDAP, and Certificate Transparency services.
