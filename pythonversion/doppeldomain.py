@@ -1,7 +1,7 @@
-### Title: Doppeldomain 
-### Author: ckmdevs
-### Usage: Check GitHub
-### Version: 0.2.1
+# Title: Doppeldomain 
+# Author: ckmdevs
+# Usage: Check GitHub
+# Version: 0.2.1
 
 import argparse
 import base64
